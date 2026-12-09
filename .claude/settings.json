@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/*)",
+      "Bash(.venv/bin/python scripts/*)",
+      "Bash(python3 -m pip install *)",
+      "Bash(python3 -m playwright install *)",
+      "Bash(git checkout -b post/*)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push -u origin post/*)",
+      "Bash(gh pr create *)"
+    ],
+    "deny": [
+      "Bash(git push origin main*)",
+      "Bash(gh pr merge *)"
+    ]
+  }
+}

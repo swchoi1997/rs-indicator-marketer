@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-10",
+  "angle": "미국 FOMC 금리 결정을 하루 앞둔 날, 코스피 하락 마감과 외국인·기관 순매도 숫자를 나란히 보여준다.",
+  "issue": {
+    "topic": "코스피·국내 증시",
+    "sources": ["nb11d3198", "n7292f84a", "n6381d45d"],
+    "related": true
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "{{target_date|date}} 국내 증시",
+      "title": "FOMC 하루 전,\n코스피 *{{indices.KOSPI|pct}}*",
+      "subtitle": "미국 금리 결정을 앞둔 날\n지수와 수급을 숫자로 봐요"
+    },
+    {
+      "type": "news",
+      "headline": "미국 금리 결정 앞두고\n국내 증시 하락 마감",
+      "body": [
+        "미국 연준(FOMC) 금리 결정을 하루 앞두고",
+        "코스피·코스닥이 모두 내린 채 장을 마쳤어요",
+        "언론은 금리 인상 경계감과 반도체 약세를 짚었어요"
+      ],
+      "sources": ["nb11d3198", "n7292f84a", "n6381d45d"]
+    },
+    {
+      "type": "stat",
+      "ref": "indices.KOSPI",
+      "note": "코스피 {{indices.KOSPI.close}}, 전일 대비 {{indices.KOSPI|chg}}"
+    },
+    {
+      "type": "flows",
+      "market": "KOSPI",
+      "title": "코스피, 누가 사고 팔았을까",
+      "note": "외국인 {{investor.KOSPI.foreigner_net|krwabs}} {{investor.KOSPI.foreigner_net|buysell}}, 개인 {{investor.KOSPI.individual_net|buysell}}"
+    },
+    {
+      "type": "feature",
+      "page": "/summary",
+      "kicker": "앱 기능 소개",
+      "title": "오늘 시장 요약",
+      "body": [
+        "지수·수급·거시지표를 한 화면에",
+        "코스피·나스닥 등락을 함께",
+        "금리·환율 흐름도 바로 확인",
+        "가입 없이 무료로 이용"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "FOMC 이후 흐름도\n매일 *숫자*로 확인하세요"
+    }
+  ]
+}
